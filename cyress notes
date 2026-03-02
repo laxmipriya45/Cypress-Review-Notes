@@ -1,0 +1,23 @@
+--Headless mode means running a browser without opening its graphical UI (window).
+     The browser runs in the background
+      You cannot see it
+      But it executes all test steps
+
+--npx cypress run
+
+     Headless mode means executing browser tests without opening the browser UI. It runs in the background and is mainly used for faster automation and CI/CD pipelines.
+
+     ==Normal Mode
+--->>>Browser window open
+--------------------------------------------------------------------
+important:
+           npx cypress run --headed --browser chrome --spec "cypress/e2e/poc2.cy.js" ---for specific file automaticcally it opens and closes
+             Only that file will execute
+            Browser will open
+            After execution it will close automatically
+            
+
+--------------------------CYPRESS architecture-----------------
+Cypress runs partly in Node.js and partly in the browser.
+Tests execute inside the browser, while a proxy server in Node.js handles network communication.
+It uses WebSocket for real-time interaction, which makes it fast and reliable.
