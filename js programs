@@ -1,0 +1,205 @@
+1. Reverse a String
+let a='priya'
+rev=""
+for(let i=4;i>=0;i--)
+{
+    rev+=a[i]
+}
+console.log(rev)
+
+2.reverse of an array
+let a=['priya','xyz','ojfb']
+rev=[ ]
+for(let i=2;i>=0;i--)
+{
+    rev += a[i]
+}
+console.log(rev)
+
+let a = [6, 9, 8]
+rev = " "
+for (let i = 2; i >= 0; i--)
+{
+    rev += a[i] + " "
+}
+console.log(rev)
+
+4.Check if a Number is Even or Odd
+let a=7;
+if(a % 2 == 0)
+{
+    console.log("even")
+}
+else{
+    console.log("odd")
+}
+
+5.Swap Two Numbers (without third variable)
+
+a=10;
+b=5;
+a=a+b;
+b=a-b;
+a=a-b;
+//console.log("a=" + a);
+console.log("a = ", a)
+console.log("b = " + b);
+
+6.swap 2 numbers using third varaibles
+let a=4;
+let b=6;
+let temp;
+
+temp=a;
+a=b;
+b=temp;
+console.log("after swapping: ")
+console.log("a = ", a);
+console.log("b = ", b);
+
+7.Find Largest Number in Array
+let arr=[8,6,9,6,1]
+largest=arr[0]
+for(let i=1; i<arr.length; i++)
+{
+   if(arr[i] > largest)
+   {
+    largest=arr[i]
+   }
+}
+console.log("Largest number is: ",largest)
+
+8.find the smallest nbr in an array
+let arr=[45,89,67,23,78,101]
+smallest=arr[0]
+for(let i=1;i<arr.length;i++)
+{
+    if(arr[i] < smallest)
+    {
+        smallest=arr[i]
+    }
+}
+console.log("smallest number is: ",smallest)
+
+9.Print numbers from 1 to 10
+for(let i=1;i<=10;i++)
+{
+    console.log(i);
+}
+
+10.Print numbers from 10 to 1 (Reverse)
+for(let i=10;i>=1;i--)
+{
+    console.log(i);
+
+}
+
+
+11.Print even numbers between 1 to 50
+
+for(let i=1; i<=50;i++)
+{
+    if(i % 2==0)
+    {
+        console.log(i);
+    }
+}
+
+12.Find sum of numbers 
+let a=[2,3,4,8,9]
+let sum=0;
+for(let i=0; i<a.length; i++)
+{
+    sum=sum+a[i];
+}
+console.log(sum);
+
+13.Check if a string is palindrome
+let arr="Level";
+rev=" ";
+for(let i=1; i>=a.length;i++)
+{
+    rev+=arr[i]
+}
+console.log(rev)
+ex:
+let str = "madam";
+let reversed = "";
+
+for (let i = str.length; i >= 1; i++) {
+    reversed = reversed + str[i];
+}
+
+if (str === reversed) {
+    console.log("Palindrome");
+} else {
+    console.log("Not Palindrome");
+}
+
+//print even numbers in an array
+arr = [11, 20, 35, 50, 60, 75];
+even_nbr = [];
+for (let i = 0; i < arr.length; i++) {    
+
+    if (arr[i] % 2 == 0) 
+    {
+        even_nbr.push(arr[i]);
+    }
+}
+console.log(even_nbr);
+
+//check if a number is prime or not
+let a=7;
+let count=0;
+for(let i=1; i<=a; i++)
+{    if(a % i == 0)
+    {
+        count++;
+    }
+}
+if(count == 2)
+{
+    console.log("prime number");
+}
+else{
+    console.log("not a prime number");
+}
+
+//let a = 10;
+//let a = 20;
+//console.log(a);
+
+How to count occurrences of specific character in a string?
+let arr='javascriptii'
+let char='i';
+let count=0;
+
+for(let i=0; i<arr.length;i++)
+{
+    if(arr[i]===char)
+    {
+        //console.log(arr[i])
+        count++;
+    }
+}
+console.log(count);
+
+15.check prime number
+let n=29, isPrime=true;
+for(i=2; i<=n/2; i++)
+{  
+      if(n % i === 0)
+      {
+          isPrime = false;
+          break;
+      }
+}
+console.log(isPrime);
+
+
+
+
+
+
+
+
